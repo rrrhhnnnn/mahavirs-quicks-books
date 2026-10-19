@@ -8,7 +8,7 @@ const Contact = () => {
       <Helmet>
         <title>Contact Mahavir Taxi Rajkot | Call +91 9173789788</title>
         <meta name="description" content="Contact Mahavir Taxi in Rajkot. Call +91 9173789788, WhatsApp us, or visit our office at Gandhigram, Rajkot for taxi bookings." />
-        <link rel="canonical" href="https://mahavirtravels.in/contact" />
+        <link rel="canonical" href="https://mahavirtoursandtravels.in/contact" />
       </Helmet>
 
       {/* Hero */}
