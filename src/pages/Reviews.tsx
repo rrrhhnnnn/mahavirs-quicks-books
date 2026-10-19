@@ -86,7 +86,7 @@ const Reviews = () => {
           name="description"
           content="Read customer reviews for Mahavir Taxi Rajkot. Rated 4.9/5 by 200+ happy travellers. Share your experience on Google!"
         />
-        <link rel="canonical" href="https://mahavirtravels.com/reviews" />
+        <link rel="canonical" href="https://mahavirtoursandtravels.in/reviews" />
       </Helmet>
 
       {/* ── Hero ── */}

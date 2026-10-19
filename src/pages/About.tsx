@@ -154,7 +154,7 @@ const About = () => {
           name="description"
           content="Mahavir Taxi - 15+ years of trusted taxi & travel services in Rajkot, Gujarat. 10,000+ happy customers, 500+ cities covered."
         />
-        <link rel="canonical" href="https://mahavirtravels.in/about" />
+        <link rel="canonical" href="https://mahavirtoursandtravels.in/about" />
       </Helmet>
 
       {/* Hero */}

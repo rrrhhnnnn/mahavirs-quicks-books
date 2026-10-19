@@ -81,7 +81,7 @@ const Home = () => {
       <Helmet>
         <title>Mahavir Taxi - Best Taxi & Cab Service in Rajkot, Gujarat</title>
         <meta name="description" content="Book reliable taxi & cab services in Rajkot with Mahavir Taxi. Swift, Ertiga, Innova Crysta, Bus & Urbania available 24/7. Call +91 91737 89788." />
-        <link rel="canonical" href="https://mahavirtravels.in/" />
+        <link rel="canonical" href="https://mahavirtoursandtravels.in/" />
       </Helmet>
 
       {/* Hero Section */}
